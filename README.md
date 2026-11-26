@@ -45,7 +45,7 @@ I'm a self-taught developer who likes building small, useful tools and figuring 
 
 ## 🏆 GitHub Trophies
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=usernam69&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1" alt="trophies" />
+  <img src="https://trophy.ryglcloud.net/?username=usernam69&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1" alt="trophies" />
 </p>
 
 ## 🐍 Contribution Snake
